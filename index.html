@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rudra Business – Theme preview</title>
+<meta name="description" content="Static preview of the Rudra Business WordPress theme.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1f1e;--teal:#0b4f4a;--teal2:#16766d;--mint:#dcefeb;--paper:#f4f7f6;--sun:#ff9f1c;--mu:#52706d;--line:rgba(13,31,30,.13);--serif:'Instrument Serif',Georgia,'Times New Roman',serif;--sans:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.02em;margin:0}
+:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+.screen-reader-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.alignleft{float:left;margin:0 24px 14px 0}.alignright{float:right;margin:0 0 14px 24px}.aligncenter{margin-inline:auto}
+.wp-caption-text,figcaption{font-size:14px;color:var(--mu);margin-top:8px}
+/* header */
+.site-head{position:sticky;top:0;z-index:50;transition:background .3s,box-shadow .3s}
+.site-head.stuck,.site-head.open{background:rgba(244,247,246,.86);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.bar{display:flex;align-items:center;gap:28px;height:76px}
+.brand{margin-right:auto;font:400 28px var(--serif);letter-spacing:-.02em}
+.brand a{text-decoration:none}
+.brand i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sun);margin-left:4px}
+.menu{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+.menu a{position:relative;text-decoration:none;font-weight:500;font-size:15px;padding:4px 0}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--sun);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.menu a:hover::after,.menu .current-menu-item>a::after{transform:scaleX(1)}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:none;place-items:center;align-content:center;gap:6px;cursor:pointer}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 28px;border-radius:14px;background:var(--teal);color:#fff;font-weight:600;text-decoration:none;border:1.5px solid var(--teal);transition:transform .25s,background .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--sun);border-color:var(--sun);color:var(--ink);transform:translateY(-3px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.sm{padding:10px 20px;font-size:15px}
+/* hero */
+.hero{padding-top:44px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border-radius:99px;background:var(--mint);font-size:14px;font-weight:600;margin:0 0 26px}
+.dot{width:9px;height:9px;border-radius:50%;background:#1fb36b;animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(31,179,107,.6)}70%,100%{box-shadow:0 0 0 10px rgba(31,179,107,0)}}
+.hero h1{font-size:clamp(44px,6.6vw,96px)}
+.lead{font-size:20px;color:var(--mu);max-width:50ch;margin:26px 0 34px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.hero-copy>*{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.hero-copy>:nth-child(2){animation-delay:.08s}.hero-copy>:nth-child(3){animation-delay:.16s}.hero-copy>:nth-child(4){animation-delay:.24s}
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+.arch{position:relative;width:min(440px,100%);aspect-ratio:4/5;margin-inline:auto;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) .15s both}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}}
+.arch>*{position:absolute;transition:transform .4s ease-out}
+.a1{inset:0;border-radius:999px 999px 28px 28px;background:linear-gradient(170deg,var(--teal2),var(--teal) 55%,#08332f)}
+.a2{inset:7% 9%;border-radius:999px 999px 14px 14px;border:1.5px solid rgba(255,255,255,.3);transform:translate(calc(var(--mx,0)*-10px),calc(var(--my,0)*-10px))}
+.a3{inset:15% 20%;border-radius:999px 999px 8px 8px;border:1.5px solid rgba(255,255,255,.18)}
+.sun{width:34%;aspect-ratio:1;left:33%;top:26%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd27a,var(--sun) 60%);box-shadow:0 0 80px rgba(255,159,28,.55);transform:translate(calc(var(--mx,0)*22px),calc(var(--my,0)*18px))}
+.steps{left:0;right:0;bottom:0;height:34%;border-radius:0 0 28px 28px;background:repeating-linear-gradient(180deg,rgba(255,255,255,.12) 0 2px,transparent 2px 22px)}
+.chip{display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:12px 16px;font-size:14px;font-weight:600;box-shadow:0 18px 40px -14px rgba(8,51,47,.4)}
+.c1{left:-8%;bottom:16%;transform:rotate(-3deg) translate(calc(var(--mx,0)*14px),calc(var(--my,0)*10px))}
+.c2{right:-5%;top:12%;transform:rotate(3deg) translate(calc(var(--mx,0)*-14px),calc(var(--my,0)*-10px))}
+.marquee{margin-top:64px;border-block:1px solid var(--line);overflow:hidden;background:#fff}
+.mq{display:flex;width:max-content;animation:mq 36s linear infinite}
+.mq span{display:flex;align-items:center;gap:60px;padding:18px 30px;font:400 34px var(--serif);white-space:nowrap}
+.mq span::after{content:"";width:10px;height:10px;background:var(--sun);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sections */
+.sec{padding:112px 0}
+.sec-h{font-size:clamp(36px,5vw,64px);max-width:16ch}
+.sec-p{color:var(--mu);max-width:54ch;margin:18px 0 0;font-size:19px}
+.svc{list-style:none;margin:56px 0 0;padding:0;border-bottom:1px solid var(--line)}
+.svc li{position:relative;overflow:hidden;border-top:1px solid var(--line)}
+.svc li::before{content:"";position:absolute;inset:0;background:var(--mint);transform:scaleX(0);transform-origin:left;transition:transform .55s cubic-bezier(.7,0,.2,1)}
+.svc li:hover::before,.svc li.open::before{transform:scaleX(1)}
+.svc-h{position:relative;display:flex;align-items:center;gap:24px;width:100%;padding:30px 12px;text-align:left;background:none;border:0;cursor:pointer;color:inherit;font:400 clamp(28px,4.2vw,56px)/1.1 var(--serif);letter-spacing:-.02em}
+.svc-h small{margin-left:auto;font:500 14px var(--sans);letter-spacing:0;color:var(--mu)}
+.pm{position:relative;width:26px;height:26px;flex:none}
+.pm::before,.pm::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:currentColor;transition:transform .35s}
+.pm::after{transform:rotate(90deg)}
+.open .pm::after{transform:rotate(0)}
+.svc-b{position:relative;display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s}
+.open .svc-b{grid-template-rows:1fr}
+.svc-b>div{overflow:hidden}
+.svc-b p{margin:0;padding:0 12px 32px;max-width:62ch;color:var(--mu)}
+.stats{background:var(--teal);color:#fff;padding:84px 0}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.st>div{border-left:1px solid rgba(255,255,255,.22);padding-left:22px}
+.st b{display:block;font:400 clamp(54px,7vw,100px)/1 var(--serif);letter-spacing:-.03em}
+.st b em{font-style:normal}
+.st span{color:#a9d4cd;font-size:15px}
+.steps-l{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:56px}
+.sp{border-top:2px solid var(--ink);padding-top:22px}
+.sp b{font:400 56px/1 var(--serif);color:var(--sun)}
+.sp h3{font-size:30px;margin:14px 0 8px}
+.sp p{margin:0;color:var(--mu);font-size:16px}
+.work{display:grid;grid-template-columns:repeat(12,1fr);gap:40px 28px;margin-top:56px}
+.card{display:block;grid-column:span 6;text-decoration:none}
+.work .card:nth-child(4n+1),.work .card:nth-child(4n+4){grid-column:span 7}
+.work .card:nth-child(4n+2),.work .card:nth-child(4n+3){grid-column:span 5}
+.tile{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,var(--teal2),var(--teal));transition:transform .5s}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.tile em{font:400 clamp(120px,20vw,240px)/1 var(--serif);font-style:normal;color:rgba(255,255,255,.14)}
+.card:hover .tile{transform:translateY(-6px)}
+.card:hover .tile img{transform:scale(1.06)}
+.card:nth-child(4n+2) .tile{background:linear-gradient(135deg,#ffb84d,var(--sun))}
+.card:nth-child(4n+3) .tile{background:linear-gradient(135deg,var(--ink),#16322f)}
+.card:nth-child(4n+4) .tile{background:linear-gradient(135deg,var(--mint),#b9ddd6)}
+.card:nth-child(4n+2) .tile em,.card:nth-child(4n+4) .tile em{color:rgba(13,31,30,.12)}
+.card h3{font-size:32px;margin:18px 0 4px}
+.card p{margin:0;color:var(--mu);font-size:15px}
+.mani{background:var(--mint);padding:110px 0}
+.mani p{margin:0;max-width:20ch;font:400 clamp(34px,5.6vw,80px)/1.08 var(--serif);letter-spacing:-.02em}
+/* footer */
+.site-foot{background:var(--ink);color:var(--paper);padding:110px 0 36px}
+.foot-h{font-size:clamp(36px,5vw,64px);color:#a9d4cd}
+.mail{display:inline-block;margin:14px 0 50px;font:400 clamp(30px,6.4vw,96px)/1.1 var(--serif);letter-spacing:-.025em;text-decoration:none;word-break:break-all;background:linear-gradient(var(--sun),var(--sun)) 0 100%/0 3px no-repeat;transition:background-size .5s}
+.mail:hover{background-size:100% 3px}
+.fg{display:flex;gap:30px 80px;flex-wrap:wrap;padding:34px 0;border-top:1px solid rgba(255,255,255,.15)}
+.fg p{margin:0 0 4px;color:#a9d4cd;font-size:15px}
+.fg a,.fg span{color:#fff;font-size:18px;text-decoration:none}
+.fb{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:22px;font-size:14px;color:#7fa7a1}
+/* inner pages */
+.page-h{padding:70px 0 40px}
+.page-h h1{font-size:clamp(40px,6vw,84px);max-width:18ch}
+.meta{margin:18px 0 0;color:var(--mu);font-size:15px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 28px;padding-bottom:70px}
+.posts .card{grid-column:auto}
+.posts .card:nth-child(n) .tile{aspect-ratio:4/3}
+.nav-links{display:flex;gap:10px;justify-content:center;padding-bottom:90px}
+.page-numbers{padding:8px 16px;border-radius:12px;border:1px solid var(--line);text-decoration:none}
+.page-numbers.current{background:var(--ink);color:var(--paper)}
+.hero-img{aspect-ratio:16/8;border-radius:24px;overflow:hidden;margin:0 auto 54px}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.prose{max-width:720px;margin:0 auto;padding-bottom:70px;font-size:19px;line-height:1.8}
+.prose h2,.prose h3{margin:1.8em 0 .5em}
+.prose h2{font-size:42px}.prose h3{font-size:30px}
+.prose a{color:var(--teal2);text-underline-offset:3px}
+.prose blockquote{margin:2em 0;padding:4px 0 4px 26px;border-left:4px solid var(--sun);font:400 28px/1.3 var(--serif)}
+.prose img{border-radius:16px}
+.prose pre{background:var(--ink);color:#e6f3f1;padding:20px;border-radius:14px;overflow:auto;font-size:15px}
+.pn{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding:30px 0 90px}
+.pn a{max-width:44%;font:400 28px/1.15 var(--serif);text-decoration:none}
+@media(max-width:900px){
+.hero-grid{grid-template-columns:1fr;gap:40px}.arch{width:min(360px,84%)}
+.st,.steps-l{grid-template-columns:1fr 1fr}.work .card{grid-column:span 12!important}.posts{grid-template-columns:1fr 1fr}.sec{padding:80px 0}
+.nav-toggle{display:grid}.bar .btn{display:none}
+.nav{position:absolute;left:0;right:0;top:76px;display:none;padding:10px 24px 24px;background:var(--paper);box-shadow:0 20px 30px -20px rgba(0,0,0,.3)}
+.site-head.open .nav{display:block}.menu{flex-direction:column;gap:4px}.menu a{display:block;padding:12px 0;font-size:18px}}
+@media(max-width:560px){.posts{grid-template-columns:1fr}.svc-h small{display:none}.st,.steps-l{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<header class="site-head"><div class="wrap bar"><div class="brand"><a href="#">Rudra Business<i></i></a></div>
+<nav class="nav" aria-label="Primary"><ul class="menu"><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#work">Work</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<a class="btn sm" href="#contact">Start a project</a><button class="nav-toggle" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button></div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="pill"><span class="dot"></span>Taking on new projects</p>
+<h1>Websites and software for businesses that want to be taken seriously.</h1>
+<p class="lead">I design and build fast, good-looking sites and small tools, from the first sketch to the live link.</p>
+<div class="cta-row"><a class="btn" href="#contact">Start a project</a><a class="btn ghost" href="#work">See recent work</a></div></div>
+<div class="arch" aria-hidden="true"><div class="a1"></div><div class="a2"></div><div class="a3"></div><div class="sun"></div><div class="steps"></div><div class="chip c1">Fast, clean, responsive</div><div class="chip c2"><span class="dot"></span>Live on Vercel</div></div></div>
+<div class="marquee" aria-hidden="true"><div class="mq"><span>Website design</span><span>Web apps</span><span>WordPress themes</span><span>Performance</span><span>Maintenance</span><span>Ecommerce</span><span>Website design</span><span>Web apps</span><span>WordPress themes</span><span>Performance</span><span>Maintenance</span><span>Ecommerce</span><span>Website design</span><span>Web apps</span><span>WordPress themes</span><span>Performance</span><span>Maintenance</span><span>Ecommerce</span><span>Website design</span><span>Web apps</span><span>WordPress themes</span><span>Performance</span><span>Maintenance</span><span>Ecommerce</span></div></div></section>
+<section class="sec" id="services"><div class="wrap"><h2 class="sec-h">What I can build for you</h2><p class="sec-p">Pick a row to see how it works. Every project starts small and ships in stages.</p><ul class="svc"><li class="open"><button class="svc-h" aria-expanded="true">Website design<small>Brand-led layouts</small><span class="pm"></span></button><div class="svc-b"><div><p>A site that looks like your business, not a template. Clear structure, strong type and pages that explain what you do within a few seconds.</p></div></div></li><li class=""><button class="svc-h" aria-expanded="false">Web apps<small>Tools that work</small><span class="pm"></span></button><div class="svc-b"><div><p>Dashboards, booking tools, calculators and task apps. Built to be fast, comfortable on phones and easy to extend later.</p></div></div></li><li class=""><button class="svc-h" aria-expanded="false">WordPress themes<small>Editable by you</small><span class="pm"></span></button><div class="svc-b"><div><p>Custom themes you can update without touching code, with sensible menus, a clean blog and a Customizer for your details.</p></div></div></li><li class=""><button class="svc-h" aria-expanded="false">Care and speed<small>Launch and beyond</small><span class="pm"></span></button><div class="svc-b"><div><p>Hosting setup, speed checks, small fixes and updates after launch, so the site keeps doing its job.</p></div></div></li></ul></div></section>
+<section class="stats"><div class="wrap st"><div><b><em data-count="5">0</em>+</b><span>Projects shipped</span></div><div><b><em data-count="3">0</em></b><span>Live on the web</span></div><div><b><em data-count="7">0</em></b><span>Certifications earned</span></div><div><b><em data-count="1">0</em> day</b><span>Typical reply time</span></div></div></section>
+<section class="sec" id="process"><div class="wrap"><h2 class="sec-h">How a project runs</h2><div class="steps-l"><div class="sp"><b>01</b><h3>Talk</h3><p>A short call or message to understand your goal, your audience and your deadline.</p></div><div class="sp"><b>02</b><h3>Plan</h3><p>Pages, content and a design direction agreed before any code is written.</p></div><div class="sp"><b>03</b><h3>Build</h3><p>Clean, responsive code, with preview links so you watch it take shape.</p></div><div class="sp"><b>04</b><h3>Launch</h3><p>Go live, test on real devices and stay around for fixes.</p></div></div></div></section>
+<section class="sec" id="work" style="padding-top:20px"><div class="wrap"><h2 class="sec-h">Recent work</h2><div class="work"><a class="card" href="https://portfolio-rudra-soni.vercel.app" target="_blank" rel="noopener"><div class="tile"><em>P</em></div><h3>Portfolio site</h3><p>Certificates, projects and live links in one place.</p></a><a class="card" href="https://weather-dashboard-rudra-soni.vercel.app" target="_blank" rel="noopener"><div class="tile"><em>V</em></div><h3>Vayu weather dashboard</h3><p>Live weather with an animated sky and air quality.</p></a><a class="card" href="https://todo-app-chi-two-11.vercel.app" target="_blank" rel="noopener"><div class="tile"><em>K</em></div><h3>Kaam to-do page</h3><p>A notebook-style task app that fills the day as you finish.</p></a></div></div></section>
+<section class="mani"><div class="wrap"><p>Fast pages, clean code and a reply within a day.</p></div></section>
+</main>
+<footer class="site-foot" id="contact"><div class="wrap"><h2 class="foot-h">Have something in mind? Let’s talk.</h2>
+<a class="mail" href="https://github.com/Ruddy2310" rel="noopener" target="_blank">github.com/Ruddy2310</a>
+<div class="fg"><div><p>Source code</p><a href="https://github.com/Ruddy2310/interview-projects" rel="noopener" target="_blank">interview-projects on GitHub</a></div><div><p>Portfolio</p><a href="https://portfolio-rudra-soni.vercel.app" rel="noopener" target="_blank">portfolio-rudra-soni.vercel.app</a></div></div>
+<div class="fb"><span>© 2026 Rudra Business</span><span>Designed and built by Rudra Soni</span></div></div></footer>
+<script>(function(){var d=document,h=d.querySelector('.site-head');if(!h)return;
+function on(){h.classList.toggle('stuck',window.scrollY>12)}on();addEventListener('scroll',on,{passive:true});
+var t=d.querySelector('.nav-toggle');
+if(t){t.addEventListener('click',function(){var o=h.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+d.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');t.setAttribute('aria-expanded',false)})})}
+d.querySelectorAll('.svc-h').forEach(function(b){b.addEventListener('click',function(){var o=b.parentNode.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
+var a=d.querySelector('.arch');
+if(a&&matchMedia('(pointer:fine)').matches){d.addEventListener('mousemove',function(e){a.style.setProperty('--mx',(e.clientX/innerWidth-.5).toFixed(3));a.style.setProperty('--my',(e.clientY/innerHeight-.5).toFixed(3))})}
+var els=d.querySelectorAll('[data-count]');
+function run(el){var to=+el.dataset.count,s=performance.now();(function f(n){var k=Math.min(1,(n-s)/1400);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(s)}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);run(e.target)}})},{threshold:.6});els.forEach(function(n){io.observe(n)})}
+else{els.forEach(function(n){n.textContent=n.dataset.count})}
+})();</script></body></html>
